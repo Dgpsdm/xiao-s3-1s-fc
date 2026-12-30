@@ -1,0 +1,6 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Exclude from Simulation","Exclude from Position Files","Footprint","Datasheet"
+"C1,C2","2","10uF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",""
+"D1,D2,D3,D4","4","SS24-MS","","","","","${EXCLUDE_FROM_POS_FILES}","Diode_SMD:D_SMA",""
+"Q1,Q2,Q3,Q4","4","SI2300","","","","","${EXCLUDE_FROM_POS_FILES}","Package_TO_SOT_SMD:SOT-23",""
+"R1,R2,R3,R11,R12,R13,R14","7","10k","","","","","${EXCLUDE_FROM_POS_FILES}","Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",""
+"U3","1","ME6211C33M5G-N","","","","","${EXCLUDE_FROM_POS_FILES}","Package_TO_SOT_SMD:SOT-23-5_HandSoldering","https://www.diodes.com/assets/Datasheets/AP2112.pdf"

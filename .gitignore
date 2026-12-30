@@ -1,0 +1,14 @@
+*-backups/
+*.bak
+*.bck
+*.lck
+~*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*-save.*
+*.rpt
+*.erc
+*.drc
