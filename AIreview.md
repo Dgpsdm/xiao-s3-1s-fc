@@ -9,6 +9,17 @@ Repository: https://github.com/Dgpsdm/xiao-s3-1s-fc
 
 ---
 
+Do an independent pre-fabrication hardware engineering review of my 2-layer 1S brushed mini-drone flight controller PCB (1 oz copper):
+
+https://github.com/Dgpsdm/xiao-s3-1s-fc
+
+Inspect the actual KiCad source files (`xiao_s3.kicad_sch`, `xiao_s3.kicad_pcb`) and `production/` files rather than relying on `README.md`.
+
+One area I specifically want you to scrutinize closely is power delivery and current handling: check the actual copper trace widths, vias, switch/jumper paths, and ground return paths for 1 oz Cu ampacity, IR drop, and whether brushed motor current spikes could cause voltage sag or brownouts on a 1S LiPo.
+
+Beyond that, don't limit yourself—tear the whole design apart (schematic, layout, power, pinouts, components, manufacturability, and assembly files) and tell me every real issue or risk you find. Back your findings with exact ref designators, nets, or measurements from the files, rank them by severity, and skip generic textbook advice.
+
+
 ### AUDIT CHECKLIST (REVIEW ALL 7 DOMAINS)
 
 #### 1. Schematic, Pinouts & Polarity
